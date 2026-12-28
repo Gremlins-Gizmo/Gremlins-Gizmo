@@ -1,16 +1,25 @@
-## Hi there 👋
+# Cédric Stockinger
 
-<!--
-**Gremlins-Gizmo/Gremlins-Gizmo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ingénieur IA Physique — Robotique, Vision par Ordinateur & Agents IA**
 
-Here are some ideas to get you started:
+Diplômé d'un Master Physique Appliquée et Ingénierie Physique (parcours Automatique, Robotique et Vision) à l'INSA Centre-Val de Loire, je conçois et intègre des LLM au sein de systèmes physiques pour automatiser des processus industriels et opérationnels.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Dans mes projets personnels, je me concentre sur la vision par ordinateur et l'implémentation de LLM.
+
+---
+
+## Projets
+
+### [AI Job Searcher](https://github.com/Gremlins-Gizmo/AI-job-searcher)
+Recherche sur des sites d'offres d'emploi de propositions correspondant aux critères désirés, via un agent LLM.
+
+### [Pony Finder](https://github.com/Gremlins-Gizmo/Pony-Finder) (dataset personnalisé)
+- Modèle de classification (CNN) entraîné sur les Mane 6.
+- Modèle de détection (YOLO) entraîné sur les Mane 6 ainsi que sur des personnages secondaires.
+
+---
+
+## Mes liens
+
+- **LinkedIn** : [linkedin.com/in/cedric-stockinger](https://www.linkedin.com/in/cedric-stockinger/)
+- **GitHub** : [github.com/Gremlins-Gizmo](https://github.com/Gremlins-Gizmo?tab=repositories)
