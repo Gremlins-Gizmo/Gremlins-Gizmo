@@ -17,6 +17,9 @@ Recherche sur des sites d'offres d'emploi de propositions correspondant aux crit
 - Modèle de classification (CNN) entraîné sur les Mane 6.
 - Modèle de détection (YOLO) entraîné sur les Mane 6 ainsi que sur des personnages secondaires.
 
+### Dataset industriel (Vision & Robotique)
+Conception et annotation d'un dataset d'objets réels (détection et segmentation d'instances) sur Roboflow Universe pour la reconnaissance et la préhension par un bras robotisé 6-axes. (https://universe.roboflow.com/cedric-stockinger)
+
 ---
 
 ## Mes liens
