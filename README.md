@@ -26,3 +26,4 @@ Conception et annotation d'un dataset d'objets réels (détection et segmentatio
 
 - **LinkedIn** : [linkedin.com/in/cedric-stockinger](https://www.linkedin.com/in/cedric-stockinger/)
 - **GitHub** : [github.com/Gremlins-Gizmo](https://github.com/Gremlins-Gizmo?tab=repositories)
+- **Robotflow** : [universe.roboflow.com/gremlinss-workspace](https://universe.roboflow.com/gremlinss-workspace)
