@@ -14,8 +14,8 @@ Dans mes projets personnels, je me concentre sur la vision par ordinateur et l'i
 Recherche sur des sites d'offres d'emploi de propositions correspondant aux critères désirés, via un agent LLM.
 
 ### [Pony Finder](https://github.com/Gremlins-Gizmo/Pony-Finder) (dataset personnalisé)
-- Modèle de classification (CNN) entraîné sur les Mane 6.
-- Modèle de détection (YOLO) entraîné sur les Mane 6 ainsi que sur des personnages secondaires.
+- Modèle de classification (CNN) entraîné sur 6 classes.
+- Modèle de détection (YOLO) entraîné sur 10 classes.
 
 ### Dataset industriel (Vision & Robotique)
 Conception et annotation d'un dataset d'objets réels (détection et segmentation d'instances) sur Roboflow Universe pour la reconnaissance et la préhension par un bras robotisé 6-axes. (https://universe.roboflow.com/cedric-stockinger)
