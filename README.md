@@ -1,6 +1,6 @@
 # Cédric Stockinger
 
-**Ingénieur IA Physique — Robotique, Vision par Ordinateur & Agents IA**
+**Ingénieur IA Embarquée & Robotique — Vision par ordinateur & Agents IA**
 
 Diplômé d'un Master Physique Appliquée et Ingénierie Physique (parcours Automatique, Robotique et Vision) à l'INSA Centre-Val de Loire, je conçois et intègre des LLM au sein de systèmes physiques pour automatiser des processus industriels et opérationnels.
 
